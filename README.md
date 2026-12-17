@@ -4,8 +4,6 @@ An interactive map and story of **20,393 open-source agentic-AI
 repositories**, every one fetched and read (README, file tree, source
 files) and classified from its actual code, not its claims.
 
-**Live: [stateofagenticai.reiuk.co.uk](https://stateofagenticai.reiuk.co.uk)**
-
 ![The map: 20,393 repositories as a point cloud](docs/hero.png)
 
 Two modes, one WebGL scene:
